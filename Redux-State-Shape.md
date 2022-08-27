@@ -1,1 +1,7 @@
-Redux State Shape here
+## NotSoundCloud's Redux State
+
+store: {
+> session: {
+> > user: 
+> }
+}
