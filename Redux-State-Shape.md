@@ -1,6 +1,6 @@
 ## Redux State
 
-store: {
+> store: {
 >      session: {
 > >        user: {
 > > >          id,
@@ -22,5 +22,6 @@ store: {
 > > >         url
 > >       },
 >   ],
- >     comments: {}
-}
+>     comments: {
+> > }
+> }
