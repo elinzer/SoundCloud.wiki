@@ -1,1 +1,1 @@
-Welcome to the SoundCloud wiki!
+Welcome to the Wiki for my Soundcloud clone, NotSoundCloud.
