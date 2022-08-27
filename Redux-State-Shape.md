@@ -1,6 +1,6 @@
 ## Redux State
 
-`store: {
+store: {
 >      session: {
 > >        user: {
 > > >          id,
@@ -9,18 +9,18 @@
 > > >          email,
 > > >          username,
 > > >          token 
-       }
-  },
-     songs: [
-       {
-        id,
-        userId,
-        albumId,
-        title,
-        description,
-        imageUrl,
-        url
-      },
-  ],
-     comments: {}
-}`
+> >        }
+>   },
+>      songs: [
+> >        {
+> > >         id,
+> > >         userId,
+ > > >        albumId,
+ > > >        title,
+> > >         description,
+> > >         imageUrl,
+> > >         url
+> >       },
+>   ],
+ >     comments: {}
+}
