@@ -25,11 +25,11 @@
 >     comments: {
 > >   {
 > > > key: {
-> > > > id,
-> > > > userId,
-> > > > songId,
-> > > > body,
-> > > > createdAt
+> > >  id,
+> > >  userId,
+> > >  songId,
+> > >  body,
+> > > createdAt
 > > > }
 > >  }
 > > }
