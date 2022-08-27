@@ -23,5 +23,14 @@
 > >       },
 >   ],
 >     comments: {
+> >   {
+> > > key: {
+> > > > id,
+> > > > userId,
+> > > > songId,
+> > > > body,
+> > > > createdAt
+> > > }
+> >  }
 > > }
 > }
