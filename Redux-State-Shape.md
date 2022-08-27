@@ -1,14 +1,14 @@
 ## Redux State
 
 `store: {
-     session: {
-       user: {
-         id,
-         firstName,
-         lastName,
-         email,
-         username,
-         token 
+>      session: {
+> >        user: {
+> > >          id,
+> > >          firstName,
+> > >          lastName,
+> > >          email,
+> > >          username,
+> > >          token 
        }
   },
      songs: [
