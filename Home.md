@@ -1,3 +1,3 @@
-Welcome to the Wiki for my Soundcloud clone, NotSoundCloud.
+Welcome to the Wiki for my project NotSoundCloud, inspired by SoundCloud.
 
 
